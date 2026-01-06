@@ -4,6 +4,7 @@ import Filters from "../components/Filters";
 import GameCard from "../components/GameCard";
 import Loader from "../components/Loader";
 import axios from "axios";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
 function Games() {
   const [filters, setFilters] = useState({
@@ -22,7 +23,6 @@ function Games() {
   useEffect(() => {
     const fetchGames = async () => {
       try {
-        const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
         const response = await axios.get(`${API_BASE_URL}/games`);
 
         const gamesData = response?.data?.data || [];

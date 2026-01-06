@@ -20,7 +20,7 @@ function Filters({ filters, setFilters }) {
         />
       </div>
 
-      <div className="grid gap-4 md:grid-cols-3 lg:grid-cols-1">
+      <div className="grid gap-4 lg:gap-0 md:grid-cols-3 lg:grid-cols-1">
         <div>
           <label className="text-sm text-textLight">
             Minimum Score
